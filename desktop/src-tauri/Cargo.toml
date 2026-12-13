@@ -1,0 +1,22 @@
+[package]
+name = "volna-desktop"
+version = "2.8.16"
+description = "Volna — frameless desktop music player with Spicy Lyrics & Discord RPC"
+authors = ["Volna"]
+edition = "2021"
+
+[lib]
+name = "volna_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+tauri-plugin-global-shortcut = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+discord-rich-presence = "1"

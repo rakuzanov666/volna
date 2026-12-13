@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build artifacts
+frontend/dist/
+desktop/src-tauri/target/
+desktop/src-tauri/target-ota/
+desktop/release-linux/
+*.AppImage
+*.deb
+*.exe
+*.msi
+*.nsis
+
+# Environment & secrets
+.env
+.env.*
+*.db
+*.db-*
+*.pem
+*.key
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
